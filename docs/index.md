@@ -1,15 +1,15 @@
 ---
 title: Maneshwar Holla
-description: Software engineer building products, writing blogs, and logging learnings.
+description: Dev, writer, and serial side-project starter — building stuff, breaking stuff, writing about both.
 ---
 
-# Hi, I'm Maneshwar Holla :wave:
+# Hey, I'm Maneshwar :wave: — aka lovestaco {: .gradient-text }
 
-I love creating new things :zap: — turning imagination into reality :rocket:.
+25, learning, building, improving, and writing — step by step, ferociously :muscle:.
 
-This is where I keep what I build and what I learn while building it.
+I write code for a living, write *about* code for fun, and occasionally do neither and just walk my dog.
 
-## Explore
+## Pick a tab
 
 <div class="grid cards" markdown>
 
@@ -17,7 +17,7 @@ This is where I keep what I build and what I learn while building it.
 
     ---
 
-    Who I am, what I work on, and the stack I reach for.
+    Who I am, what I work on, and the dog that runs my morale.
 
     [:octicons-arrow-right-24: About](about.md)
 
@@ -41,16 +41,18 @@ This is where I keep what I build and what I learn while building it.
 
     ---
 
-    Things I've shipped — tools, apps, and experiments.
+    Things I've shipped — and a few I'm still pretending aren't on fire.
 
     [:octicons-arrow-right-24: Products](products/index.md)
 
 </div>
 
-## Elsewhere
+## The lowdown
 
-- GitHub — [@lovestaco](https://github.com/lovestaco)
-- X / Twitter — [@athreyac4](https://x.com/athreyac4)
-- LinkedIn — [maneshwar-athreya](https://www.linkedin.com/in/maneshwar-athreya/)
+- :briefcase:{ .lg .middle } Full-stack engineer — currently at **Tecsys**, previously **Flipkart** and **Antino**, still tinkering part-time at **Hexmos**
+- :sparkles:{ .lg .middle } Maintain open-source projects that somehow crossed **1,000+ ⭐**
+- :handshake:{ .lg .middle } Mentor for **GSSoC'26**
+- :keyboard:{ .lg .middle } Write on [dev.to](https://dev.to/lovestaco) — **500k+ reads** and counting
 
-[:octicons-arrow-right-24: Get in touch](contact.md)
+[:octicons-arrow-right-24: More about me](about.md){ .md-button }
+[:octicons-arrow-right-24: Get in touch](contact.md){ .md-button .md-button--primary }

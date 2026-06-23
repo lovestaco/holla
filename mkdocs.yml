@@ -1,5 +1,5 @@
 site_name: Maneshwar Holla
-site_description: Software engineer building products, writing blogs, and logging learnings.
+site_description: Dev, writer, and serial side-project starter — building stuff, breaking stuff, writing about both.
 site_url: https://lovestaco.github.io/holla/
 repo_name: lovestaco/holla
 repo_url: https://github.com/lovestaco/holla
@@ -8,22 +8,22 @@ copyright: "&copy; 2026 Maneshwar Holla"
 
 theme:
   name: material
-  icon:
-    logo: material/code-braces
+  logo: media/logo.png
+  favicon: media/favicon.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: black
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-7
+        icon: material/weather-night
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: black
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: Switch to light mode
   features:
     - navigation.tabs
@@ -36,6 +36,9 @@ theme:
     - search.suggest
     - search.highlight
     - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - admonition
@@ -73,9 +76,19 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/lovestaco
+      name: GitHub
     - icon: fontawesome/brands/x-twitter
       link: https://x.com/athreyac4
+      name: X / Twitter
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/maneshwar-athreya/
+      name: LinkedIn
+    - icon: simple/devdotto
+      link: https://dev.to/lovestaco
+      name: DEV blog
+    - icon: simple/wakatime
+      link: https://wakatime.com/@lovestaco
+      name: WakaTime
     - icon: fontawesome/solid/envelope
       link: mailto:athreyac4@gmail.com
+      name: Email
